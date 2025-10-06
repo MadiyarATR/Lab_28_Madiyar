@@ -1,0 +1,10 @@
+{
+  "products": [
+    {"type": "MEAT", "displayName": "Мясо", "basePrice": 12, "weight": 5},
+    {"type": "DRIED_FRUIT", "displayName": "Сухофрукты", "basePrice": 9, "weight": 3},
+    {"type": "GRAIN", "displayName": "Зерно", "basePrice": 6, "weight": 4},
+    {"type": "FLOUR", "displayName": "Мука", "basePrice": 7, "weight": 4},
+    {"type": "FABRICS", "displayName": "Ткани", "basePrice": 15, "weight": 6},
+    {"type": "PAINT", "displayName": "Краска", "basePrice": 20, "weight": 2}
+  ]
+}

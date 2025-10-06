@@ -1,0 +1,10 @@
+{
+  "cities": [
+    {"name": "Астерия", "preferred": ["MEAT", "FLOUR"]},
+    {"name": "Беллор", "preferred": ["FABRICS"]},
+    {"name": "Караван", "preferred": ["GRAIN", "DRIED_FRUIT", "PAINT"]},
+    {"name": "Дельмар", "preferred": ["PAINT", "FABRICS"]},
+    {"name": "Этинер", "preferred": ["MEAT"]},
+    {"name": "Форте", "preferred": ["DRIED_FRUIT", "GRAIN"]}
+  ]
+}
